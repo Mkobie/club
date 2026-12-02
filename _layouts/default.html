@@ -1,0 +1,132 @@
+{% comment %}
+  Shorthand used in index.md:
+  {: .tagline}                  after a paragraph: show it as a tagline
+  *A line in asterisks*         on a line of its own: a note with the wine bar
+  ### Name under ## Game ideas  a game; link to it with [Name](#name)
+  {: .further-label #some-id}   a further-reading list; link to it with [text](#some-id)
+  {: .hidden} under a ## heading  hide that section
+  #### Name                     a writer or blog in the readings
+{% endcomment %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+</head>
+<body>
+<div class="sheet">
+
+  <main>
+{{ content }}
+  </main>
+
+</div>
+<script>
+  function isBlank(node) {
+    return node && node.nodeType === 3 && !node.textContent.trim();
+  }
+  function startsLine(node) {
+    while (isBlank(node) && !/\n/.test(node.textContent)) node = node.previousSibling;
+    return !node || node.nodeName === "BR" || (node.nodeType === 3 && /\n\s*$/.test(node.textContent));
+  }
+  function endsLine(node) {
+    while (isBlank(node)) node = node.nextSibling;
+    return !node || node.nodeName === "BR";
+  }
+  document.querySelectorAll("main em").forEach(function (em) {
+    if (startsLine(em.previousSibling) && endsLine(em.nextSibling)) em.classList.add("note");
+  });
+
+  document.querySelectorAll("a[href]").forEach(function (link) {
+    if (link.hostname && link.hostname !== location.hostname) {
+      link.target = "_blank";
+      link.rel = "noopener";
+    }
+  });
+
+  var reveals = {};
+  var gamesHeading = document.getElementById("game-ideas");
+  if (gamesHeading) {
+    var node = gamesHeading.nextElementSibling, current = null;
+    while (node && node.tagName !== "H2") {
+      if (node.tagName === "H3") {
+        current = reveals[node.id] = [];
+        current.isGame = true;
+      } else if (current) {
+        current.push(node.cloneNode(true));
+      }
+      node = node.nextElementSibling;
+    }
+  }
+  document.querySelectorAll("main .further-label[id]").forEach(function (label) {
+    var parts = [], node = label;
+    while (node && (node.classList.contains("further-label") || node.classList.contains("further"))) {
+      var copy = node.cloneNode(true);
+      copy.removeAttribute("id");
+      parts.push(copy);
+      node = node.nextElementSibling;
+    }
+    reveals[label.id] = parts;
+  });
+
+  document.querySelectorAll("main a[href^='#']").forEach(function (link) {
+    var id = link.getAttribute("href").slice(1);
+    if (!reveals[id]) return;
+    link.classList.add("reveal");
+    if (reveals[id].isGame) link.classList.add("game");
+    link.setAttribute("aria-expanded", "false");
+    link.addEventListener("click", function (event) {
+      event.preventDefault();
+      if (link.box) {
+        link.box.remove();
+        link.box = null;
+        link.setAttribute("aria-expanded", "false");
+        return;
+      }
+      var box = document.createElement("span");
+      box.className = reveals[id].isGame ? "reveal-box game" : "reveal-box";
+      reveals[id].forEach(function (part) { box.appendChild(part.cloneNode(true)); });
+      var after = link;
+      while (after.nextSibling && after.nextSibling.nodeName !== "BR") after = after.nextSibling;
+      after = after.nextSibling || after;
+      after.parentNode.insertBefore(box, after.nextSibling);
+      link.box = box;
+      link.setAttribute("aria-expanded", "true");
+    });
+  });
+
+  [3, 2].forEach(function (level) {
+    var stop = new RegExp("^H[1-" + level + "]$");
+    document.querySelectorAll("main h" + level).forEach(function (heading) {
+      var details = document.createElement("details");
+      var summary = document.createElement("summary");
+      heading.parentNode.insertBefore(details, heading);
+      summary.appendChild(heading);
+      details.appendChild(summary);
+      while (details.nextSibling && !stop.test(details.nextSibling.nodeName)) {
+        details.appendChild(details.nextSibling);
+      }
+      if (level === 3) {
+        details.className = "card";
+        var first = summary.nextElementSibling;
+        if (first && first.classList.contains("tagline")) summary.appendChild(first);
+      }
+    });
+  });
+
+  document.addEventListener("toggle", function (event) {
+    var section = event.target;
+    if (section.nodeName !== "DETAILS" || section.open) return;
+    section.querySelectorAll("details[open]").forEach(function (inner) { inner.open = false; });
+    section.querySelectorAll("a.reveal[aria-expanded='true']").forEach(function (link) { link.click(); });
+  }, true);
+
+  document.querySelectorAll("main summary > .hidden").forEach(function (heading) {
+    heading.closest("details").hidden = true;
+  });
+</script>
+</body>
+</html>

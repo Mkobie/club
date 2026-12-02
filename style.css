@@ -1,0 +1,171 @@
+:root {
+  --page: #efe9df;
+  --sheet: #fdfbf7;
+  --ink: #221d1a;
+  --quiet: #6a625a;
+  --line: #e6dfd3;
+  --partner: #8e2f52;
+  --music: #4644a0;
+
+  --sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --measure: 38rem;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--page); }
+
+body {
+  margin: 0;
+  padding: 3rem 1rem 4rem;
+  font-family: var(--sans);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--page);
+}
+
+.sheet {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 2.5rem clamp(1.25rem, 6vw, 4.5rem) 3.5rem;
+  background: var(--sheet);
+}
+
+@media (max-width: 30rem) {
+  body { padding: 0; }
+}
+
+main { max-width: var(--measure); margin: 0 auto; }
+
+h2, h3 { font-weight: 400; line-height: 1.2; text-wrap: balance; }
+h2 { font-size: 1.4rem; margin: 2.5rem 0 0.75rem; }
+h3 { font-size: 1.05rem; font-weight: 600; margin: 1.5rem 0 0.3rem; }
+
+p { margin: 0 0 1rem; }
+main li { margin: 0.35rem 0; }
+
+a {
+  color: var(--music);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+a:hover { color: var(--partner); }
+a:focus-visible { outline: 2px solid var(--music); outline-offset: 2px; }
+
+.tagline {
+  font-size: 1.1rem;
+  font-style: italic;
+  color: var(--quiet);
+  margin-bottom: 0.75rem;
+}
+
+em.note {
+  display: block;
+  position: relative;
+  margin: 0.25rem 0 0.3rem 2rem;
+  padding-left: 0.75rem;
+  font-style: normal;
+  font-size: 0.98rem;
+  color: var(--ink);
+}
+em.note::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.15em;
+  bottom: 0.15em;
+  width: 2px;
+  background: var(--partner);
+}
+
+details { margin-top: 2.25rem; }
+
+summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+}
+summary::-webkit-details-marker { display: none; }
+summary > h2, summary > h3 { margin: 0; }
+summary > h2::before {
+  content: "+";
+  display: inline-block;
+  width: 1.1em;
+  color: var(--quiet);
+  font-weight: 400;
+}
+details[open] > summary > h2::before { content: "\2212"; }
+details[open] > summary { margin-bottom: 0.75rem; }
+summary:focus-visible { outline: 2px solid var(--music); outline-offset: 2px; }
+
+details.card {
+  margin-top: 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+}
+details.card > summary {
+  position: relative;
+  margin: 0;
+  padding: 0.7rem 2.5rem 0.7rem 1rem;
+  background: var(--page);
+}
+details.card > summary::after {
+  content: "+";
+  position: absolute;
+  top: 0.7rem;
+  right: 1rem;
+  color: var(--quiet);
+}
+details.card[open] > summary::after { content: "\2212"; }
+details.card > summary .tagline { margin: 0.2rem 0 0; font-size: 1rem; }
+details.card > :not(summary) { margin-left: 1rem; margin-right: 1rem; }
+details.card > summary + * { margin-top: 0.9rem; }
+details.card > :last-child:not(summary) { margin-bottom: 1rem; }
+
+a.reveal {
+  color: var(--partner);
+  text-decoration-style: dotted;
+  text-decoration-thickness: 1.5px;
+  cursor: pointer;
+}
+a.reveal[aria-expanded="true"] { text-decoration-style: solid; }
+a.reveal:not(.game) { color: var(--quiet); }
+
+.reveal-box {
+  display: block;
+  margin: 0.4rem 0 0.6rem;
+  padding: 0.6rem 0.9rem;
+  background: var(--page);
+  border-radius: 4px;
+  font-weight: 400;
+}
+.reveal-box.game { background: #f4ebea; }
+.reveal-box p { margin: 0; }
+.reveal-box p + p { margin-top: 0.5rem; }
+
+h4 {
+  margin: 1.75rem 0 0.35rem;
+  font-size: 0.8rem;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--quiet);
+}
+h4 a { color: inherit; text-decoration-color: var(--line); }
+h4 a:hover { color: var(--music); }
+h4 ~ p { margin-bottom: 0.4rem; }
+h4 ~ p a { text-decoration: none; }
+h4 ~ p a:hover { text-decoration: underline; }
+
+.further-label { margin: 0.6rem 0 0.2rem 2rem; font-size: 0.95rem; color: var(--quiet); }
+.further { list-style: none; margin: 0 0 1rem 2rem; padding: 0; font-size: 0.95rem; color: var(--quiet); }
+.further li { margin: 0.3rem 0; }
+.further a { text-decoration: none; }
+.further a:hover { text-decoration: underline; }
+.reveal-box .further-label, .reveal-box .further { margin-left: 0; }
+.reveal-box .further-label { margin-top: 0; }
+.reveal-box .further:last-child { margin-bottom: 0; }

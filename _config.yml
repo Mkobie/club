@@ -1,0 +1,8 @@
+title: "A new club?"
+description: A small club for exploring the art of social partner dancing together.
+
+markdown: kramdown
+
+exclude:
+  - DESIGN_BRIEF*
+  - brief/
