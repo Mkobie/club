@@ -45,6 +45,7 @@ What does it mean to lead? To follow? How does being an ELEF scene impact this? 
 
 ## Foundations
 {: .hidden}
+
 There are a few ideas about partner dancing that I keep coming back to. They are the foundation underpinning my dancing, and yield many topics I'd like to explore. Here they are, in no particular order:
 
 **Connection** The magic happens when we are dancing in connection with our partner, and as a couple connected to the music.  
