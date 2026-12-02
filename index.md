@@ -16,7 +16,7 @@ A follow at rest stays at rest, and a follow in motion stays in motion at the sa
 - Where can we redirect the follow, where we don't usually? (interrupted tuck turn)
 - Where can we extend a move, where usually we would change direction? (basic with extended triples; promenade in a swing out)  
 
-Game: [The human soccer-ball](#the-human-soccer-ball)
+Game: [Catch](#catch)
 
 ### F=ma
 Force and acceleration as a function of follower inertia
@@ -41,7 +41,7 @@ Game: [Mirroring](#mirroring)
 **Discussion:** Bobby's original article (lost to the sands of time) sparked quite the debate, and [a ton of interesting discourse](#further-reading). Thoughts?  
 What does it mean to lead? To follow? How does being an ELEF scene impact this? What do I change when I switch roles vs what stays the same? Where does musicality emerge in the couple? What preconditions exist that gate musicality in a dance? How does agency fit in? What does it mean to dance with “Leader energy” or “Follower energy”?  
 **Game:** [Leader energy, follower energy](#leader-energy-follower-energy)  
-**Discussion:** what did you experience? How did the extremes feel - could you the person in the follow position actually lead the person in the lead position if you pushed it far enough? What elements, or balance, of leader and follower energy do you want to take forward with you in your own dancing?  
+**Discussion:** what did you experience? How did the extremes feel - could the person in the follow position actually lead the person in the lead position if you pushed it far enough? What elements, or balance, of leader and follower energy do you want to take forward with you in your own dancing?  
 
 ## Foundations
 {: .hidden}
@@ -62,9 +62,9 @@ There are a few ideas about partner dancing that I keep coming back to. They are
 ### Leader energy, follower energy
 Start dancing normally. The caller shouts “switch roles”, or “leaders, use \_\_\_\_ energy”, or “follower, use \_\_\_\_ energy” during the dance. Chaos and experimentation ensues.
 
-### The human soccer-ball
+### Catch
 Sit in a circle, and roll a ball back and forth. Change its direction, add spin. You are the leaders, the ball is the follower. Discuss. Then replace the ball with a person.  
-It's nice to do this in groups of three: two leads passing the one follow back and forth.
+It's nice to do this in groups of three: two leads tossing the one follow back and forth.
 
 ### Tone spectrum
 Dance in a couple! Then decide where on the range of low to high each partner's average tone is. The lower tone people go to one side of the room, and higher tone people the other. Couple up again, and compare tone again. Repeat until we have a rough order of lowest to high default tone.  
