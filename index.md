@@ -6,14 +6,6 @@ A book club, but for dancing?
 
 Yes! Because there is some kind of magic that happens when you are dancing in connection with your partner, and as a couple connected to the music. And I want more of it! You too?
 
-## Example club meeting 
-**Topic:** Leading and following  
-**Pre-reading:** Bobby White's article [Swing Analogies: A Great Follower is a Proactive Passenger](https://swungover.wordpress.com/2010/12/21/swing-analogies-a-great-follower-is-a-proactive-passenger/)  
-**Discussion:** Bobby's original article (lost to the sands of time) sparked quite the debate, and [a ton of interesting discourse](#further-reading). Thoughts?  
-What does it mean to lead? To follow? How does being an ELEF scene impact this? What do I change when I switch roles vs what stays the same? Where does musicality emerge in the couple? What preconditions exist that gate musicality in a dance? How does agency fit in? What does it mean to dance with “Leader energy” or “Follower energy”?  
-**Game:** [Leader energy, follower energy](#leader-energy-follower-energy)  
-**Discussion:** what did you experience? How did the extremes feel - could you the person in the follow position actually lead the person in the lead position if you pushed it far enough? What elements, or balance, of leader and follower energy do you want to take forward with you in your own dancing?  
-
 ## December trial & topics
 If there is interest, lets try it out for December! 
 I suggest we start with the following three topics, Newton's three laws of dance.
@@ -42,6 +34,14 @@ For every leader action there is an equal and opposite follow reaction.
 - Where can we over-exaggerate tension and compression in our dance? (teeny-tiny and fast vs big squishy - for sugar pushes, swing outs, where else?)
 
 Game: [Mirroring](#mirroring)
+
+## Example club meeting 
+**Topic:** Leading and following  
+**Pre-reading:** Bobby White's article [Swing Analogies: A Great Follower is a Proactive Passenger](https://swungover.wordpress.com/2010/12/21/swing-analogies-a-great-follower-is-a-proactive-passenger/)  
+**Discussion:** Bobby's original article (lost to the sands of time) sparked quite the debate, and [a ton of interesting discourse](#further-reading). Thoughts?  
+What does it mean to lead? To follow? How does being an ELEF scene impact this? What do I change when I switch roles vs what stays the same? Where does musicality emerge in the couple? What preconditions exist that gate musicality in a dance? How does agency fit in? What does it mean to dance with “Leader energy” or “Follower energy”?  
+**Game:** [Leader energy, follower energy](#leader-energy-follower-energy)  
+**Discussion:** what did you experience? How did the extremes feel - could you the person in the follow position actually lead the person in the lead position if you pushed it far enough? What elements, or balance, of leader and follower energy do you want to take forward with you in your own dancing?  
 
 ## Foundations
 There are a few ideas about partner dancing that I keep coming back to. They are the foundation underpinning my dancing, and yield many topics I'd like to explore. Here they are, in no particular order:
