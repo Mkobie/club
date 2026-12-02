@@ -44,6 +44,7 @@ What does it mean to lead? To follow? How does being an ELEF scene impact this? 
 **Discussion:** what did you experience? How did the extremes feel - could you the person in the follow position actually lead the person in the lead position if you pushed it far enough? What elements, or balance, of leader and follower energy do you want to take forward with you in your own dancing?  
 
 ## Foundations
+{: .hidden}
 There are a few ideas about partner dancing that I keep coming back to. They are the foundation underpinning my dancing, and yield many topics I'd like to explore. Here they are, in no particular order:
 
 **Connection** The magic happens when we are dancing in connection with our partner, and as a couple connected to the music.  
