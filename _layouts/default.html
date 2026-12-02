@@ -20,7 +20,7 @@
 <div class="sheet">
 
   <main>
-{{ content }}
+{{ content | replace: '<a href="http', '<a target="_blank" rel="noopener" href="http' }}
   </main>
 
 </div>
@@ -38,13 +38,6 @@
   }
   document.querySelectorAll("main em").forEach(function (em) {
     if (startsLine(em.previousSibling) && endsLine(em.nextSibling)) em.classList.add("note");
-  });
-
-  document.querySelectorAll("a[href]").forEach(function (link) {
-    if (link.hostname && link.hostname !== location.hostname) {
-      link.target = "_blank";
-      link.rel = "noopener";
-    }
   });
 
   var reveals = {};
@@ -126,6 +119,26 @@
 
   document.querySelectorAll("main summary > .hidden").forEach(function (heading) {
     heading.closest("details").hidden = true;
+  });
+
+  var spacer = document.createElement("div");
+  document.body.appendChild(spacer);
+  document.addEventListener("click", function (event) {
+    var summary = event.target.closest("summary");
+    if (!summary || !summary.parentNode.open) return;
+    var before = summary.getBoundingClientRect().top;
+    setTimeout(function () {
+      var target = window.scrollY + summary.getBoundingClientRect().top - before;
+      for (var i = 0; i < 3; i++) {
+        var room = document.documentElement.scrollHeight - window.innerHeight;
+        if (target > room) spacer.style.height = (spacer.offsetHeight + target - room) + "px";
+      }
+      window.scrollTo(0, target);
+    }, 0);
+  });
+  window.addEventListener("scroll", function () {
+    var below = spacer.getBoundingClientRect().bottom - window.innerHeight;
+    if (below > 0) spacer.style.height = Math.max(0, spacer.offsetHeight - below) + "px";
   });
 </script>
 </body>
