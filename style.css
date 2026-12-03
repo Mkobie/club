@@ -176,3 +176,6 @@ h4 ~ p a:hover { text-decoration: underline; }
 .reveal-box .further-label, .reveal-box .further { margin-left: 0; }
 .reveal-box .further-label { margin-top: 0; }
 .reveal-box .further:last-child { margin-bottom: 0; }
+
+.between { margin: 1.25rem 0 0; }
+.between + details.card { margin-top: 0.3rem; }

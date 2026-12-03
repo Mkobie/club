@@ -5,6 +5,7 @@
   ### Name under ## Game ideas  a game; link to it with [Name](#name)
   {: .further-label #some-id}   a further-reading list; link to it with [text](#some-id)
   {: .hidden} under a ## heading  hide that section
+  {: .between}                  after a paragraph: keep it out of the card above
   #### Name                     a writer or blog in the readings
 {% endcomment %}
 <!doctype html>
@@ -99,7 +100,8 @@
       heading.parentNode.insertBefore(details, heading);
       summary.appendChild(heading);
       details.appendChild(summary);
-      while (details.nextSibling && !stop.test(details.nextSibling.nodeName)) {
+      while (details.nextSibling && !stop.test(details.nextSibling.nodeName) &&
+             !(level === 3 && details.nextSibling.classList && details.nextSibling.classList.contains("between"))) {
         details.appendChild(details.nextSibling);
       }
       if (level === 3) {

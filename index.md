@@ -31,9 +31,16 @@ Game: [Tone spectrum](#tone-spectrum)
 For every leader action there is an equal and opposite follow reaction.
 {: .tagline}
 - Leader gives tension / compression / neutral, follower matches it, in motion and volume
-- Where can we over-exaggerate tension and compression in our dance? (teeny-tiny and fast vs big squishy - for sugar pushes, swing outs, where else?)
+- Where can we over-exaggerate tension and compression in our dance? (teeny-tiny and fast vs big and stretchy - for sugar pushes, swing outs, where else?)
 
 Game: [Mirroring](#mirroring)
+
+Then maybe...
+{: .between}
+
+### Spotlight on the Sugar Push
+- What makes an excellent sugar push? (3 laws of motion)
+- Where can you go next (so many places...! Promenade, swing out, rotation, where else?)
 
 ## Example club meeting 
 **Topic:** Leading and following  
