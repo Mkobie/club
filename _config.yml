@@ -7,8 +7,8 @@ future: true
 meeting:
   start: "10:00"
   end: "12:00"
-  place: Ramen Mofu, Rotterdam
-  where: "meeting at 10am at [Ramen Mofu (Rotterdam)](https://www.google.com/maps/search/?api=1&query=Ramen+Mofu+Rotterdam)"
+  place: Timmerhuis atrium (Halvemaanpassage), Rotterdam
+  where: "meeting at 10am at [Timmerhuis atrium (Halvemaanpassage), Rotterdam](https://www.google.com/maps/search/?api=1&query=Timmerhuis+Halvemaanpassage+Rotterdam)"
 
 collections:
   meetings:

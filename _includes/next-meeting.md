@@ -1,6 +1,6 @@
 {% include meetings.html %}
 {% if next %}
-## Next meeting
+## Upcoming meeting
 {: .open}
 
 ### {{ next.title }}: {{ next.question }}

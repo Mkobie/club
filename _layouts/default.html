@@ -21,7 +21,7 @@
   {%- if page.url == "/" %}
     {%- include meetings.html %}
     {%- if next %}
-      {%- capture description %}Next meeting: {{ next.date | date: "%A %-d %B" }}, {{ site.meeting.where | markdownify | strip_html | strip }}. {{ next.title }}: {{ next.question }}{% endcapture %}
+      {%- capture description %}Upcoming meeting: {{ next.date | date: "%A %-d %B" }}, {{ site.meeting.where | markdownify | strip_html | strip }}. {{ next.title }}: {{ next.question }}{% endcapture %}
     {%- endif %}
   {%- endif %}
   {%- if page.collection == "meetings" %}
