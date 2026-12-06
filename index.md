@@ -7,7 +7,7 @@ There is some kind of magic that happens when you are dancing in connection with
 
 {% include next-meeting.md %}
 
-## What shall we tackle next?
+## What shall we dive into next?
 Here is a collection of some possible topics. Suggestions are welcome!
 
 ### Following
