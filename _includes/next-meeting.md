@@ -8,9 +8,9 @@
 {{ next.date | date: "%A, %B %-d" }}, {{ site.meeting.where }}
 {: .tagline}
 
-**Add to calendar:** [Google / Android]({{ google }}) · [Apple / other](meeting.ics)
+{% unless site.meeting.place == "To be confirmed" %}**Add to calendar:** [Google / Android]({{ google }}) · [Apple / other](meeting.ics)
 
-**Optional pre-reading:** [{{ next.reading.title }}]({{ next.reading.url }})
+{% endunless %}**Optional pre-reading:** [{{ next.reading.title }}]({{ next.reading.url }})
 
 **Agenda:**
 {% for item in next.agenda %}- {{ item }}
