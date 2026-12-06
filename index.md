@@ -30,6 +30,8 @@ Game: [Tone spectrum](#tone-spectrum)
 ### Action and reaction  
 For every leader action there is an equal and opposite follow reaction.
 {: .tagline}
+Watch: [Lindy hop connection](https://www.youtube.com/watch?v=Xo36VszY8Nw) · Lindybeige
+
 - Leader gives tension / compression / neutral, follower matches it, in motion and volume
 - Where can we over-exaggerate tension and compression in our dance? (teeny-tiny and fast vs big and stretchy - for sugar pushes, swing outs, where else?)
 
@@ -153,3 +155,6 @@ Further reading, suggested by me:
 [Essays](https://verotango.com/essays/)
 
 #### [Dance with Gina](https://dancewithgina.com/)
+
+#### [Lindybeige](https://www.youtube.com/@lindybeige)
+[Lindy hop connection](https://www.youtube.com/watch?v=Xo36VszY8Nw) (video)
