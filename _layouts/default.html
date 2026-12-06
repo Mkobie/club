@@ -5,6 +5,7 @@
   ### Name under ## Game ideas  a game; link to it with [Name](#name)
   {: .further-label #some-id}   a further-reading list; link to it with [text](#some-id)
   {: .hidden} under a ## heading  hide that section
+  {: .open} under a heading     start that section open
   {: .between}                  after a paragraph: keep it out of the card above
   #### Name                     a writer or blog in the readings
 {% endcomment %}
@@ -15,6 +16,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ site.title }}</title>
   <meta name="description" content="{{ site.description }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ site.title }}">
+  <meta property="og:description" content="{{ site.description }}">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -121,6 +125,9 @@
 
   document.querySelectorAll("main summary > .hidden").forEach(function (heading) {
     heading.closest("details").hidden = true;
+  });
+  document.querySelectorAll("main summary > .open").forEach(function (heading) {
+    heading.closest("details").open = true;
   });
 
   var spacer = document.createElement("div");

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Co-Motion//EN
+BEGIN:VEVENT
+UID:2026-12-13@mkobie.github.io
+DTSTAMP:20261206T120000Z
+DTSTART:20261213T090000Z
+DTEND:20261213T110000Z
+SUMMARY:Co-Motion: From chaos to creation
+LOCATION:Ramen Mofu\, Rotterdam
+DESCRIPTION:From chaos to creation: how do we move together in an improvise
+ d dance?\n\nOptional pre-reading: What is Lindy Hop and why's it so specia
+ l?\nhttps://sharonmdavis.com/what-is-lindy-hop-and-whys-it-so-special/\n\n
+ Agenda:\n- Icebreaker\n- Discussion: What is Lindy Hop and why's it so spe
+ cial?\n- Game: Three kinds of Co-Motion (or\, what is fundamental?)\n- Wha
+ t do we want from future meetings?\n- Social dancing till noon\n\nMore inf
+ o: https://mkobie.github.io/club/
+URL:https://mkobie.github.io/club/
+END:VEVENT
+END:VCALENDAR
