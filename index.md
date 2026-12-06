@@ -3,26 +3,9 @@ layout: default
 ---
 
 # Co-Motion
-There is some kind of magic that happens when you are dancing in connection with your partner, and as a couple connected to the music. The Co-Motion Club is a group for people who want more of that magic.
+There is some kind of magic that happens when you are dancing in connection with your partner, and as a couple connected to the music. The Co-Motion Club is a group for people who meet up to discuss articles and play dance games together in pursuit of that magic.
 
-## Next meeting
-{: .open}
-
-### From chaos to creation: how do we move together in an improvised dance?
-{: .open}
-Sunday, December 13, meeting at 10am at [Ramen Mofu (Rotterdam)](https://www.google.com/maps/search/?api=1&query=Ramen+Mofu+Rotterdam)
-{: .tagline}
-
-**Add to calendar:** [Google / Android](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Co-Motion%3A%20From%20chaos%20to%20creation&dates=20261213T100000/20261213T120000&ctz=Europe/Amsterdam&location=Ramen%20Mofu%2C%20Rotterdam&details=From%20chaos%20to%20creation%3A%20how%20do%20we%20move%20together%20in%20an%20improvised%20dance%3F%0A%0AOptional%20pre-reading%3A%20What%20is%20Lindy%20Hop%20and%20why%27s%20it%20so%20special%3F%0Ahttps%3A%2F%2Fsharonmdavis.com%2Fwhat-is-lindy-hop-and-whys-it-so-special%2F%0A%0AAgenda%3A%0A-%20Icebreaker%0A-%20Discussion%3A%20What%20is%20Lindy%20Hop%20and%20why%27s%20it%20so%20special%3F%0A-%20Game%3A%20Three%20kinds%20of%20Co-Motion%20%28or%2C%20what%20is%20fundamental%3F%29%0A-%20What%20do%20we%20want%20from%20future%20meetings%3F%0A-%20Social%20dancing%20till%20noon%0A%0AMore%20info%3A%20https%3A%2F%2Fmkobie.github.io%2Fclub%2F) · [Apple / other](meeting.ics)
-
-**Optional pre-reading:** [What is Lindy Hop and why's it so special?](https://sharonmdavis.com/what-is-lindy-hop-and-whys-it-so-special/)
-
-**Agenda:**
-- Icebreaker
-- Discussion: What is Lindy Hop and why’s it so special?
-- Game: Three kinds of Co-Motion (or, what is fundamental?)
-- What do we want from future meetings?
-- Social dancing till noon
+{% include next-meeting.md %}
 
 ## What shall we tackle next?
 Here is a collection of some possible topics. Suggestions are welcome!

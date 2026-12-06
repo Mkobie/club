@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<p class="back"><a href="../../">Co-Motion</a></p>
+<h1>{{ page.title }}</h1>
+<p class="tagline">{{ page.question }}</p>
+<p class="meeting-meta">Meeting {{ page.slug | plus: 0 }} · {{ page.date | date: "%A %-d %B %Y" }}</p>
+{% if page.reading %}<p><strong>Optional pre-reading:</strong> <a href="{{ page.reading.url }}">{{ page.reading.title }}</a>{% if page.reading.by %} · {{ page.reading.by }}{% endif %}</p>{% endif %}
+{{ content }}

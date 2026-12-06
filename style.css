@@ -180,3 +180,16 @@ h4 ~ p a:hover { text-decoration: underline; }
 
 .between { margin: 1.25rem 0 0; }
 .between + details.card { margin-top: 0.3rem; }
+
+.back { margin: 0 0 1.5rem; font-size: 0.9rem; }
+.back a { color: var(--quiet); text-decoration: none; }
+.back a::before { content: "\2190\00a0"; }
+.back a:hover { color: var(--partner); }
+.meeting-meta { font-size: 0.9rem; color: var(--quiet); }
+
+blockquote {
+  margin: 1rem 0 1rem 2rem;
+  padding-left: 0.75rem;
+  border-left: 2px solid var(--line);
+  color: var(--quiet);
+}

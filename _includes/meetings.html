@@ -1,0 +1,31 @@
+{%- assign today = site.time | date: "%Y%m%d" | plus: 0 -%}
+{%- assign next = nil -%}
+{%- assign past = "" | split: "" -%}
+{%- assign sorted = site.meetings | sort: "date" -%}
+{%- for m in sorted -%}
+  {%- assign day = m.date | date: "%Y%m%d" | plus: 0 -%}
+  {%- if day >= today -%}
+    {%- unless next -%}{%- assign next = m -%}{%- endunless -%}
+  {%- else -%}
+    {%- assign past = past | push: m -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- if next -%}
+{%- assign day = next.date | date: "%Y%m%d" -%}
+{%- assign start = site.meeting.start | remove: ":" -%}
+{%- assign end = site.meeting.end | remove: ":" -%}
+{%- capture details -%}
+{{ next.title }}: {{ next.question }}
+
+Optional pre-reading: {{ next.reading.title }}
+{{ next.reading.url }}
+
+Agenda:
+{% for item in next.agenda %}- {{ item }}
+{% endfor %}
+More info: {{ site.home }}
+{%- endcapture -%}
+{%- capture google -%}
+https://calendar.google.com/calendar/render?action=TEMPLATE&text={{ "Co-Motion: " | append: next.title | url_encode }}&dates={{ day }}T{{ start }}00/{{ day }}T{{ end }}00&ctz={{ site.timezone }}&location={{ site.meeting.place | url_encode }}&details={{ details | url_encode }}
+{%- endcapture -%}
+{%- endif -%}

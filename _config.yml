@@ -1,5 +1,25 @@
 title: Co-Motion
-description: "Next meeting: Sunday 13 December, 10am, Rotterdam. From chaos to creation: how do we move together in an improvised dance?"
+description: A small club for exploring the art of social partner dancing together.
+timezone: Europe/Amsterdam
+home: https://mkobie.github.io/club/
+future: true
+
+meeting:
+  start: "10:00"
+  end: "12:00"
+  place: Ramen Mofu, Rotterdam
+  where: "meeting at 10am at [Ramen Mofu (Rotterdam)](https://www.google.com/maps/search/?api=1&query=Ramen+Mofu+Rotterdam)"
+
+collections:
+  meetings:
+    output: true
+    permalink: /meetings/:name/
+
+defaults:
+  - scope:
+      type: meetings
+    values:
+      layout: meeting
 
 markdown: kramdown
 

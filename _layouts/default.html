@@ -5,6 +5,7 @@
   ### Name under ## Game ideas  a game; link to it with [Name](#name)
   {: .further-label #some-id}   a further-reading list; link to it with [text](#some-id)
   {: .hidden} under a ## heading  hide that section
+  {% include next-meeting.md %}   the next meeting card, built from _meetings/
   {: .open} under a heading     start that section open
   {: .between}                  after a paragraph: keep it out of the card above
   #### Name                     a writer or blog in the readings
@@ -14,12 +15,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ site.title }}</title>
-  <meta name="description" content="{{ site.description }}">
+  {%- assign parts = page.url | split: "/" %}
+  {%- capture root %}{% for part in parts offset: 1 %}../{% endfor %}{% endcapture %}
+  {%- assign description = site.description %}
+  {%- if page.url == "/" %}
+    {%- include meetings.html %}
+    {%- if next %}
+      {%- capture description %}Next meeting: {{ next.date | date: "%A %-d %B" }}, {{ site.meeting.where | markdownify | strip_html | strip }}. {{ next.title }}: {{ next.question }}{% endcapture %}
+    {%- endif %}
+  {%- endif %}
+  {%- if page.collection == "meetings" %}
+    {%- assign day = page.date | date: "%Y%m%d" | plus: 0 %}
+    {%- assign today = site.time | date: "%Y%m%d" | plus: 0 %}
+    {%- if day >= today %}
+  <meta name="robots" content="noindex">
+    {%- endif %}
+  {%- endif %}
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ description }}">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="{{ site.title }}">
-  <meta property="og:description" content="{{ site.description }}">
-  <link rel="stylesheet" href="style.css">
+  <meta property="og:title" content="{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}">
+  <meta property="og:description" content="{{ description }}">
+  <link rel="stylesheet" href="{{ root }}style.css">
 </head>
 <body>
 <div class="sheet">

@@ -1,20 +1,36 @@
-BEGIN:VCALENDAR
+---
+layout: null
+---
+{% include meetings.html %}{% if next %}{% capture nl %}
+{% endcapture %}BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Co-Motion//EN
+BEGIN:VTIMEZONE
+TZID:Europe/Amsterdam
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-13@mkobie.github.io
-DTSTAMP:20261206T120000Z
-DTSTART:20261213T090000Z
-DTEND:20261213T110000Z
-SUMMARY:Co-Motion: From chaos to creation
-LOCATION:Ramen Mofu\, Rotterdam
-DESCRIPTION:From chaos to creation: how do we move together in an improvise
- d dance?\n\nOptional pre-reading: What is Lindy Hop and why's it so specia
- l?\nhttps://sharonmdavis.com/what-is-lindy-hop-and-whys-it-so-special/\n\n
- Agenda:\n- Icebreaker\n- Discussion: What is Lindy Hop and why's it so spe
- cial?\n- Game: Three kinds of Co-Motion (or\, what is fundamental?)\n- Wha
- t do we want from future meetings?\n- Social dancing till noon\n\nMore inf
- o: https://mkobie.github.io/club/
-URL:https://mkobie.github.io/club/
+UID:meeting-{{ next.slug }}@co-motion
+DTSTAMP:{{ site.time | date: "%Y%m%dT%H%M%S" }}Z
+DTSTART;TZID=Europe/Amsterdam:{{ day }}T{{ start }}00
+DTEND;TZID=Europe/Amsterdam:{{ day }}T{{ end }}00
+SUMMARY:Co-Motion: {{ next.title | replace: ",", "\," | replace: ";", "\;" }}
+LOCATION:{{ site.meeting.place | replace: ",", "\," | replace: ";", "\;" }}
+DESCRIPTION:{{ details | replace: "\", "\\" | replace: ",", "\," | replace: ";", "\;" | replace: nl, "\n" }}
+URL:{{ site.home }}
 END:VEVENT
 END:VCALENDAR
+{% endif %}
