@@ -70,6 +70,10 @@
     reveals[label.id] = parts;
   });
 
+  function lineEnd(node) {
+    while (node.nextSibling && node.nextSibling.nodeName !== "BR" && !(node.nextSibling.classList && node.nextSibling.classList.contains("reveal-box"))) node = node.nextSibling;
+    return node.nextSibling && node.nextSibling.nodeName === "BR" ? node.nextSibling : node;
+  }
   document.querySelectorAll("main a[href^='#']").forEach(function (link) {
     var id = link.getAttribute("href").slice(1);
     if (!reveals[id]) return;
@@ -84,12 +88,13 @@
         link.setAttribute("aria-expanded", "false");
         return;
       }
+      var after = lineEnd(link);
+      document.querySelectorAll("main a.reveal[aria-expanded='true']").forEach(function (other) {
+        if (lineEnd(other) === after) other.click();
+      });
       var box = document.createElement("span");
       box.className = reveals[id].isGame ? "reveal-box game" : "reveal-box";
       reveals[id].forEach(function (part) { box.appendChild(part.cloneNode(true)); });
-      var after = link;
-      while (after.nextSibling && after.nextSibling.nodeName !== "BR") after = after.nextSibling;
-      after = after.nextSibling || after;
       after.parentNode.insertBefore(box, after.nextSibling);
       link.box = box;
       link.setAttribute("aria-expanded", "true");

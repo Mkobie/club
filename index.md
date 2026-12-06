@@ -10,7 +10,7 @@ There is some kind of magic that happens when you are dancing in connection with
 
 ### From chaos to creation: how do we move together in an improvised dance?
 {: .open}
-Sunday, December 13, meeting at 10am outside [Ramen Mofu (Rotterdam)](https://www.google.com/maps/search/?api=1&query=Ramen+Mofu+Rotterdam)
+Sunday, December 13, meeting at 10am at [Ramen Mofu (Rotterdam)](https://www.google.com/maps/search/?api=1&query=Ramen+Mofu+Rotterdam)
 {: .tagline}
 
 **Add to calendar:** [Google / Android](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Co-Motion%3A%20From%20chaos%20to%20creation&dates=20261213T100000/20261213T120000&ctz=Europe/Amsterdam&location=Ramen%20Mofu%2C%20Rotterdam&details=From%20chaos%20to%20creation%3A%20how%20do%20we%20move%20together%20in%20an%20improvised%20dance%3F%0A%0AOptional%20pre-reading%3A%20What%20is%20Lindy%20Hop%20and%20why%27s%20it%20so%20special%3F%0Ahttps%3A%2F%2Fsharonmdavis.com%2Fwhat-is-lindy-hop-and-whys-it-so-special%2F%0A%0AAgenda%3A%0A-%20Icebreaker%0A-%20Discussion%3A%20What%20is%20Lindy%20Hop%20and%20why%27s%20it%20so%20special%3F%0A-%20Game%3A%20Three%20kinds%20of%20Co-Motion%20%28or%2C%20what%20is%20fundamental%3F%29%0A-%20What%20do%20we%20want%20from%20future%20meetings%3F%0A-%20Social%20dancing%20till%20noon%0A%0AMore%20info%3A%20https%3A%2F%2Fmkobie.github.io%2Fclub%2F) · [Apple / other](meeting.ics)
@@ -24,9 +24,16 @@ Sunday, December 13, meeting at 10am outside [Ramen Mofu (Rotterdam)](https://ww
 - What do we want from future meetings?
 - Social dancing till noon
 
-## December trial & topics
-If there is interest, lets try it out for December! 
-I suggest we start with the following three topics, Newton's three laws of dance.
+## What shall we tackle next?
+Here is a collection of some possible topics. Suggestions are welcome!
+
+### Following
+Inspiration: [My Mindset for Following](https://www.youtube.com/watch?v=58kea8MWGnk) · Laura Glaess  
+Games: [Follower headphones](#follower-headphones), [Office chair](#office-chair), [Leader headphones](#leader-headphones)
+
+
+### Leading
+Is anyone interested in collaborating on making this with me?
 
 ### The Law of Inertia  
 A follow at rest stays at rest, and a follow in motion stays in motion at the same speed and direction — unless influenced by a leader.
@@ -55,20 +62,9 @@ Watch: [Lindy hop connection](https://www.youtube.com/watch?v=Xo36VszY8Nw) · Li
 
 Game: [Mirroring](#mirroring)
 
-Then maybe...
-{: .between}
-
-### Spotlight on the Sugar Push
+### Sugar Push
 - What makes an excellent sugar push? (3 laws of motion)
 - Where can you go next (so many places...! Promenade, swing out, rotation, where else?)
-
-## Example club meeting 
-**Topic:** Leading and following  
-**Pre-reading:** Bobby White's article [Swing Analogies: A Great Follower is a Proactive Passenger](https://swungover.wordpress.com/2010/12/21/swing-analogies-a-great-follower-is-a-proactive-passenger/)  
-**Discussion:** Bobby's original article (lost to the sands of time) sparked quite the debate, and [a ton of interesting discourse](#further-reading). Thoughts?  
-What does it mean to lead? To follow? How does being an ELEF scene impact this? What do I change when I switch roles vs what stays the same? Where does musicality emerge in the couple? What preconditions exist that gate musicality in a dance? How does agency fit in? What does it mean to dance with “Leader energy” or “Follower energy”?  
-**Game:** [Leader energy, follower energy](#leader-energy-follower-energy)  
-**Discussion:** what did you experience? How did the extremes feel - could the person in the follow position actually lead the person in the lead position if you pushed it far enough? What elements, or balance, of leader and follower energy do you want to take forward with you in your own dancing?  
 
 ## Foundations
 {: .hidden}
@@ -101,9 +97,17 @@ Then, couple up: person with lowest tone with person with highest tone. Try to i
 Standing in couples, face to face, holding both hands. Leader initiates compression, neutral tension, changing up the order, how much compression / tension, duration. Follower matches what the lead gives them as perfectly as possible. Get creative!  
 Fun fact: this is the very first exercise I did in my very first swing dance class. And it's my favourite exercise still to this day.
 
-### Headphones
+### Follower headphones
 Only the follow hears the music, eg with headphones. The follow is responsible for communicating the beat and the rhythm to the lead, through their body.  
+How much musical information can the follow communicate without taking over the lead?  
+How does the experience of leading change when you experience the music through the follow?  
 See also "1. Rhythm" in Laura Glaess' [My Mindset for Following](https://www.youtube.com/watch?v=58kea8MWGnk).
+
+### Leader headphones
+Only the lead hears the music, eg with headphones. The lead is responsible for communicating the beat and the rhythm to the follow, through their body.  
+How much musical information can the lead communicate while leading?  
+How does the experience of following change when you can no longer hear the music yourself?  
+See also "4. Dancing" in Laura Glaess' [My Mindset for Following](https://www.youtube.com/watch?v=58kea8MWGnk).
 
 ### Office chair
 The follow sits on an office chair. The lead moves them around the floor, and the follow uses their arm(s) and core to keep their body oriented towards the lead.  
