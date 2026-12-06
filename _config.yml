@@ -8,7 +8,7 @@ meeting:
   start: "10:00"
   end: "12:00"
   place: Timmerhuis atrium (Halvemaanpassage), Rotterdam
-  where: "meeting at 10am at [Timmerhuis atrium (Halvemaanpassage), Rotterdam](https://www.google.com/maps/search/?api=1&query=Timmerhuis+Halvemaanpassage+Rotterdam)"
+  where: "meeting at 10am in the [Timmerhuis atrium](https://www.google.com/maps/search/?api=1&query=Timmerhuis+Halvemaanpassage+Rotterdam)"
 
 collections:
   meetings:
