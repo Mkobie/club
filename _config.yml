@@ -7,8 +7,8 @@ future: true
 meeting:
   start: "10:00"
   end: "12:00"
-  place: To be confirmed
-  where: "meeting at 10am, location to be confirmed"
+  place: Timmerhuis atrium (Halvemaanpassage), Rotterdam
+  where: "meeting at 10am in the [Timmerhuis atrium](https://www.google.com/maps/search/?api=1&query=Timmerhuis+Halvemaanpassage+Rotterdam)"
 
 collections:
   meetings:
